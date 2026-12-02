@@ -6,7 +6,7 @@
 
 🎥 [TaewookSKKU 유튜브 채널](https://www.youtube.com/@TaewookSKKU)
 
-
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=utsi12345)](https://solved.ac/profile/utsi12345)
 
 ## 저장소 활동
 
